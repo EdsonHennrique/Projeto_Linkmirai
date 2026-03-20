@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkMirai - Design Web Excepcional</title>
+    <link rel="stylesheet" href="static\css\style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">LinkMirai</a>
+
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir Menu">
+                ☰
+            </button>
+
+            <nav>
+                <ul id="nav-list">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#portfolio">Portfólio</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato" class="btn btn-primary" style="color:white;">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero container">
+        <div class="badge">
+            ✨ Design Web Excepcional
+        </div>
+        <h1>Bem-vindo à <br><span>LinkMirai</span></h1>
+        <p>Transformamos suas ideias em experiências digitais únicas e memoráveis. Design web moderno, criativo e
+            responsivo para o seu negócio.</p>
+        <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">Ver Portfólio &rarr;</a>
+            <a href="#contato" class="btn btn-outline">Fale Conosco</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre container">
+        <div class="section-header">
+            <h2>Sobre a <span>LinkMirai</span></h2>
+            <p>Somos uma microempresa especializada em design web moderno e responsivo. Nossa missão é criar
+                experiências digitais que conectam marcas ao seu público de forma única e memorável.</p>
+        </div>
+        <div class="grid-4">
+            <div class="card">
+                <div class="icon-box">🎯</div>
+                <h3>Foco no Cliente</h3>
+                <p>Cada projeto é único e desenvolvido pensando nas necessidades específicas do seu negócio.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">💡</div>
+                <h3>Criatividade</h3>
+                <p>Soluções inovadoras e criativas que destacam sua marca no mercado digital.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">👥</div>
+                <h3>Colaboração</h3>
+                <p>Trabalhamos lado a lado com você em todas as etapas do projeto.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">🏆</div>
+                <h3>Qualidade</h3>
+                <p>Comprometimento com a excelência em cada detalhe do seu projeto.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+        <div class="section-header">
+            <h2>Nosso <span>Portfólio</span></h2>
+            <p>Conheça alguns dos projetos que desenvolvemos com dedicação e criatividade</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="websites">Websites</button>
+            <button class="filter-btn" data-filter="branding">Branding</button>
+            <button class="filter-btn" data-filter="e-commerce">E-commerce</button>
+        </div>
+
+        <div class="grid-3">
+            <div class="portfolio-card" data-category="e-commerce">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=600&q=80"
+                        alt="Café" class="portfolio-img">
+                    <span class="badge-destaque">Destaque</span>
+                </div>
+                <div class="portfolio-content">
+                    <div class="tags">
+                        <span class="tag">E-commerce</span>
+                        <span class="tag">2024</span>
+                    </div>
+                    <h3>Café Boutique Online</h3>
+                    <p>E-commerce moderno e elegante para uma cafeteria especializada, com sistema de assinatura.</p>
+                    <p class="client">Cliente: Café Aroma</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card" data-category="websites">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80"
+                        alt="Yoga" class="portfolio-img">
+                    <span class="badge-destaque">Destaque</span>
+                </div>
+                <div class="portfolio-content">
+                    <div class="tags">
+                        <span class="tag">Websites</span>
+                        <span class="tag">2024</span>
+                    </div>
+                    <h3>Studio de Yoga Zen</h3>
+                    <p>Website minimalista e relaxante para estúdio de yoga, com sistema de agendamento online.</p>
+                    <p class="client">Cliente: Yoga Zen</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card" data-category="branding">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+                    alt="Tech" class="portfolio-img">
+                <div class="portfolio-content">
+                    <div class="tags">
+                        <span class="tag">Branding</span>
+                        <span class="tag">2024</span>
+                    </div>
+                    <h3>Tech Startup Branding</h3>
+                    <p>Identidade visual completa para startup de tecnologia, incluindo logo e guia de estilo.</p>
+                    <p class="client">Cliente: InnovateTech</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="servicos container">
+        <div class="section-header">
+            <h2>Nossos <span>Serviços</span></h2>
+            <p>Oferecemos soluções completas para estabelecer e fortalecer sua presença digital</p>
+        </div>
+        <div class="grid-4">
+            <div class="card">
+                <div class="icon-box">🖥️</div>
+                <h3>Web Design</h3>
+                <p>Criação de websites modernos, responsivos e otimizados para conversão.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">🎨</div>
+                <h3>Branding</h3>
+                <p>Desenvolvimento de identidade visual única que representa a essência da sua marca.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">📱</div>
+                <h3>Design Mobile</h3>
+                <p>Interfaces mobile-first que garantem a melhor experiência em dispositivos móveis.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">🛒</div>
+                <h3>E-commerce</h3>
+                <p>Lojas online completas e otimizadas para vendas e experiência do usuário.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato container">
+        <div class="section-header">
+            <h2>Entre em <span>Contato</span></h2>
+            <p>Vamos conversar sobre o seu projeto? Estamos prontos para transformar suas ideias em realidade</p>
+        </div>
+        <div class="contato-container">
+            <div class="contato-info">
+                <h3>Informações de Contato</h3>
+                <p>Estamos disponíveis para atender você e responder todas as suas dúvidas.</p>
+                <div class="info-item">
+                    <div class="icon-box">✉️</div>
+                    <div class="info-text">
+                        <h4>Email</h4>
+                        <p>contato@linkmirai.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon-box">📞</div>
+                    <div class="info-text">
+                        <h4>Telefone</h4>
+                        <p>+55 (11) 9999-9999</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="contato-form">
+                <form id="formContato" action="/enviar" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" class="form-control" placeholder="Seu nome completo"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="seu@email.com"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" class="form-control"
+                            placeholder="Conte-nos sobre seu projeto..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">Enviar Mensagem ✉️</button>
+                </form>
+            </div>
+
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="logo" style="font-size: 1.2rem; margin-bottom: 10px;">LinkMirai</h4>
+                    <p>Criando experiências digitais únicas e memoráveis para sua marca.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#portfolio">Portfólio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>contato@linkmirai.com</li>
+                        <li>+55 (11) 9999-9999</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 LinkMirai. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script src="static\js\script.js"></script>
+</body>
+
+</html>
